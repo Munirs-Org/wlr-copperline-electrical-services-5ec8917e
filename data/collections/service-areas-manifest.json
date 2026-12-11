@@ -1,0 +1,56 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-11T02:31:21.485Z",
+  "posts": [
+    {
+      "id": "c1f8fdab-578a-43d5-a207-ff2147cba719",
+      "title": "Raleigh, NC",
+      "slug": "raleigh-nc",
+      "url": "/service-areas/raleigh-nc",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Licensed electrical service for Raleigh homes, from panel upgrades to EV charger installs.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T02:31:03.220Z"
+    },
+    {
+      "id": "43a3b2f8-a03f-4b06-ae00-6c0c01949cc4",
+      "title": "Cary, NC",
+      "slug": "cary-nc",
+      "url": "/service-areas/cary-nc",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Licensed electrical work for Cary homes, from panel upgrades to EV charger installs. Same-day scheduling and upfront pricing on every job.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T02:31:03.336Z"
+    },
+    {
+      "id": "164482c3-eb8d-4dce-8db6-85b08eacff26",
+      "title": "Apex, NC",
+      "slug": "apex-nc",
+      "url": "/service-areas/apex-nc",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Licensed residential electrical work for Apex homes, from panel upgrades to EV charger installation.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T02:31:02.559Z"
+    },
+    {
+      "id": "1ef0e9c1-7efd-4682-a939-bb9d54036fa6",
+      "title": "Wake Forest, NC",
+      "slug": "wake-forest-nc",
+      "url": "/service-areas/wake-forest-nc",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Licensed residential electrician service for Wake Forest homes, from panel upgrades to EV charger installs.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T02:31:11.153Z"
+    }
+  ]
+}

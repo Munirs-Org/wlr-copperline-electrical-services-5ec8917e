@@ -1,0 +1,287 @@
+{
+  "id": "43a3b2f8-a03f-4b06-ae00-6c0c01949cc4",
+  "title": "Cary, NC",
+  "slug": "cary-nc",
+  "primaryKeyword": "residential electrician in cary",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Request a Free Estimate in Cary",
+      "buttonLink": "/contact?service=Residential%20Electrician%20in%20Cary",
+      "buttonText": "Request a Free Estimate",
+      "description": "Tell us about your panel, EV charger, lighting, or troubleshooting project and we will schedule a licensed electrician to your Cary home, often within 48 hours."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Panel upgrades, service changes, and other code-required work are permitted through the Town of Cary and inspected by the town before we consider the job complete. We handle all scheduling and paperwork for you.",
+        "question": "Do you pull permits for electrical work in Cary?"
+      },
+      {
+        "answer": "Absolutely. We install Level 2 EV chargers on dedicated 240-volt circuits, starting with a load calculation to confirm your panel can handle the additional demand and recommending a panel upgrade if needed.",
+        "question": "Can you install an EV charger in my Cary garage?"
+      },
+      {
+        "answer": "Frequent breaker trips, flickering lights when appliances start, a 100-amp panel, or visible scorching are all common indicators. Our electricians perform a load calculation during the estimate to give you a definitive answer.",
+        "question": "How do I know if my panel needs to be upgraded?"
+      },
+      {
+        "answer": "Yes. Copperline Electrical Services serves homes across the Triangle, including Apex, Raleigh, and surrounding communities. See our service areas page for the full list of locations we cover.",
+        "question": "Do you serve neighborhoods outside of Cary?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Residential%20Electrician%20in%20Cary",
+      "ctaText": "Request a Free Estimate",
+      "headline": "Residential Electrician in Cary",
+      "subheadline": "Licensed electrical work for Cary homes, from panel upgrades to EV charger installs. Same-day scheduling and upfront pricing on every job."
+    },
+    "slots": {
+      "internal_links": "/service-areas | /contact | /service-areas/apex-nc"
+    },
+    "excerpt": "Licensed electrical work for Cary homes, from panel upgrades to EV charger installs. Same-day scheduling and upfront pricing on every job.",
+    "process": {
+      "steps": [
+        {
+          "title": "Request a Free Estimate",
+          "stepNumber": 1,
+          "description": "Call or submit our contact form with a description of your project. We schedule a Cary visit, often within 24 to 48 hours for standard requests."
+        },
+        {
+          "title": "On-Site Diagnosis & Quote",
+          "stepNumber": 2,
+          "description": "Your electrician inspects the system, explains findings in plain language, and provides a fixed written quote with all options and pricing."
+        },
+        {
+          "title": "Install, Inspect & Walkthrough",
+          "stepNumber": 3,
+          "description": "We complete the work, pull and pass any required town permits, label your panel, and walk you through the finished job before we leave."
+        }
+      ],
+      "headline": "How Cary Scheduling Works"
+    },
+    "features": [
+      {
+        "title": "Licensed & Permitted Work",
+        "description": "Every Cary job is performed by NC-licensed electricians with permits pulled and town inspections scheduled whenever code requires them."
+      },
+      {
+        "title": "EV Charger Specialists",
+        "description": "Level 2 charger installation with proper load calculations, dedicated 240V circuits, and guidance on utility rebate programs for Triangle homeowners."
+      },
+      {
+        "title": "Upfront, Fixed Pricing",
+        "description": "You approve a written quote before work begins, so the number on the estimate is the number on your invoice."
+      }
+    ],
+    "overview": [
+      "Copperline Electrical Services provides licensed residential electrician work throughout Cary, NC, covering everything from 200-amp panel upgrades and EV charger installation to whole-home surge protection, lighting design, and ceiling fan installs. Our electricians pull town permits, follow NEC code to the letter, and treat every Cary home with the same care we would our own.",
+      "Cary's housing stock ranges from 1980s builds in older neighborhoods to new construction near Green Level, and each era brings different wiring challenges. Aging aluminum branch circuits, overloaded panels, and outdated grounding are common findings during our troubleshooting visits. We diagnose first, explain your options second, and quote every repair before work begins.",
+      "Every project ends with a walkthrough, labeled panel, and documented results you can file for resale or insurance purposes. Whether you need a single fixture hung in Lochmere or a full service panel replacement near Bond Park, you get bonded, background-checked electricians and workmanship backed by warranty."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Typical recommended panel capacity for modern homes",
+            "value": "200A"
+          },
+          {
+            "label": "Turnaround for priority Cary troubleshooting calls",
+            "value": "24hr"
+          },
+          {
+            "label": "Permitted and inspected work on code-required jobs",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "100-amp panels common in pre-2000 Cary neighborhoods",
+          "Increased EV adoption driving garage circuit upgrades",
+          "North Carolina summer storm surges stressing unprotected panels",
+          "Aluminum branch wiring in select 1970s-era homes"
+        ],
+        "eyebrow": "Local Context",
+        "heading": "Why Cary Homes Need a Dedicated Residential Electrician",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Cary has grown rapidly since the 1990s, and many neighborhoods still run on the electrical systems installed at build. Homes from the 1980s and 1990s often carry 100-amp panels that were fine for their era but struggle with modern loads: EV charging, heat pumps, tankless water heaters, and a growing stack of always-on electronics. When breakers trip frequently or lights flicker when large appliances cycle on, that is the panel asking for help.",
+          "Newer Cary subdivisions present a different problem set: builder-grade fixtures, minimal dedicated circuits in garages, and no surge protection on the service entrance. Our residential electricians start every Cary visit with a load calculation and system inspection, so recommendations are based on what your home actually needs rather than a generic upsell."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Panel upgrade",
+              "1–2 days",
+              "Yes"
+            ],
+            [
+              "EV charger install",
+              "Half day",
+              "Sometimes"
+            ],
+            [
+              "Whole-home surge protection",
+              "2–3 hours",
+              "No"
+            ],
+            [
+              "Lighting or ceiling fan install",
+              "2–4 hours",
+              "No"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Typical Duration",
+            "Permit Required"
+          ]
+        },
+        "bullets": [
+          "Panel upgrades to 200-amp service with permit and inspection",
+          "Level 2 EV charger circuits with utility rebate guidance",
+          "Whole-home surge protection at the service entrance",
+          "Indoor and outdoor lighting, fans, and smart-ready wiring"
+        ],
+        "eyebrow": "Scope of Work",
+        "heading": "Electrical Services We Deliver in Cary, NC",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our Cary service menu covers the full residential electrical lifecycle. Panel upgrades replace undersized or obsolete breaker panels with code-compliant 200-amp service, often paired with new grounding and surge suppression at the meter. EV charger installation includes load calculations, dedicated 240-volt circuits, and Level 2 charger mounting configured for your specific vehicle and utility rate plan.",
+          "Beyond the big-ticket items, we handle the daily work that keeps homes safe and functional: recessed and LED lighting installs, ceiling fan mounting with proper fan-rated boxes, GFCI and AFCI protection updates, outlet and switch replacement, and diagnostic troubleshooting for dead circuits, flickering lights, and unexplained breaker trips. Larger projects may include a table of typical scopes so you can plan budget and timeline."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Faster Level 2 EV charging versus a standard outlet",
+            "value": "6x"
+          },
+          {
+            "label": "Surprise charges — quotes are fixed before work starts",
+            "value": "0"
+          },
+          {
+            "label": "Workmanship warranty on every job",
+            "value": "1yr+"
+          }
+        ],
+        "bullets": [
+          "Labeled panel directory and circuit map provided",
+          "Workmanship warranty on all completed repairs",
+          "Photos and documentation for resale or insurance files",
+          "Town of Cary permit coordination handled for you"
+        ],
+        "eyebrow": "Deliverables",
+        "heading": "What You Get From Every Copperline Job",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "A finished Copperline project in Cary comes with more than working outlets. You receive a labeled and mapped electrical panel, documented load calculations, and photos of concealed work before drywall or insulation goes back in. Permit-based jobs include the town inspection sign-off, and every repair is covered by our workmanship warranty alongside manufacturer warranties on panels, chargers, and devices.",
+          "Homeowners consistently report measurable improvements after upgrades: no more nuisance breaker trips, faster EV charging at full rated speed overnight, and surge events absorbed at the panel instead of reaching TVs, computers, and HVAC boards. Those outcomes are the reason our scheduling calendar stays booked with referrals from neighbors across the Triangle."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Confirm active NC electrical license and insurance",
+          "Require written scope and fixed pricing before work begins",
+          "Ask about permit and inspection handling for panel work",
+          "Check warranty terms on both labor and equipment"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "How to Choose a Residential Electrician in Cary",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "North Carolina requires a licensed electrical contractor for most residential work beyond simple device swaps, and Cary's town inspections are thorough. Verify any electrician you hire holds an active NC license, pulls permits for panel and service work, and carries both liability insurance and workers' compensation. Ask whether the person quoting your job is the person performing it, and get the scope and price in writing before any wires are touched.",
+          "Red flags worth walking away from: quotes given sight-unseen over the phone for panel work, requests for full payment upfront, and refusal to schedule a town inspection. A qualified residential electrician will welcome questions about load calculations, charger sizing, and surge protection placement, because getting those details right is what separates a durable installation from a callback."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Raleigh, NC",
+      "Cary, NC",
+      "Apex, NC",
+      "Wake Forest, NC"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Residential Electrician in Cary",
+    "firstH2": "Residential Electrician In Cary Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-copperline-electrical-services-5ec8917e.vercel.app/service-areas/cary-nc",
+        "name": "Residential Electrician in Cary",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Copperline Electrical Services",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover residential electrician in cary with Copperline Electrical Services. Delivering dependable quality and verified care in Raleigh. Call us now.",
+        "serviceType": "residential electrician in cary"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you pull permits for electrical work in Cary?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Panel upgrades, service changes, and other code-required work are permitted through the Town of Cary and inspected by the town before we consider the job complete. We handle all scheduling and paperwork for you.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you install an EV charger in my Cary garage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. We install Level 2 EV chargers on dedicated 240-volt circuits, starting with a load calculation to confirm your panel can handle the additional demand and recommending a panel upgrade if needed.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I know if my panel needs to be upgraded?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Frequent breaker trips, flickering lights when appliances start, a 100-amp panel, or visible scorching are all common indicators. Our electricians perform a load calculation during the estimate to give you a definitive answer.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve neighborhoods outside of Cary?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Copperline Electrical Services serves homes across the Triangle, including Apex, Raleigh, and surrounding communities. See our service areas page for the full list of locations we cover.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-copperline-electrical-services-5ec8917e.vercel.app",
+        "name": "Copperline Electrical Services",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover residential electrician in cary with Copperline Electrical Services. Delivering dependable quality and verified care in Raleigh. Call us now."
+      }
+    ],
+    "metaTitle": "Residential Electrician In Cary by Copperline - HQ |...",
+    "keywordDensity": 0.61,
+    "primaryKeyword": "residential electrician in cary",
+    "metaDescription": "Discover residential electrician in cary with Copperline Electrical Services. Delivering dependable quality and verified care in Raleigh. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T02:31:03.336Z"
+}
